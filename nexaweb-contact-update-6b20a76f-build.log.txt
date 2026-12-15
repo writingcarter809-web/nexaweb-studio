@@ -1,0 +1,15 @@
+Starting post processing
+Post processing - Forms
+Processing form - project-enquiry
+Detected form fields:
+ - subject
+ - project-type
+ - name
+ - email
+ - message
+ - bot-field
+Post processing - header rules
+Post processing - redirect rules
+Post processing done
+Section completed: postprocessing
+Site is live ✨
