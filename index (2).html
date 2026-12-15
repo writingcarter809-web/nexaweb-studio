@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NexaWeb Studio | Websites for hotels, restaurants and startups</title>
+<meta name="description" content="NexaWeb Studio designs and builds fast, professional websites for hotels, restaurants, startups and small businesses.">
+<style>
+:root{
+  --ink:#0e1b2c;
+  --mist:#eef3f6;
+  --teal:#14705c;
+  --amber:#ffb703;
+  --white:#ffffff;
+  --muted:#51606f;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Georgia,"Times New Roman",serif;color:var(--ink);background:var(--white);line-height:1.65;font-size:17px}
+h1,h2,h3,.brand,.btn,nav a{font-family:"Trebuchet MS","Segoe UI",Arial,sans-serif}
+a{color:inherit}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+header{background:var(--ink);color:var(--white)}
+.bar{display:flex;justify-content:space-between;align-items:center;padding:16px 0}
+.brand{font-weight:700;font-size:1.15rem;letter-spacing:.2px}
+.brand span{color:var(--amber)}
+nav a{text-decoration:none;font-size:.95rem;margin-left:16px;opacity:.9}
+nav a:hover,nav a:focus{opacity:1;text-decoration:underline}
+.hero{padding:56px 0 72px}
+.hero h1{font-size:clamp(2rem,7vw,3.4rem);line-height:1.15;max-width:15em}
+.hero p{margin-top:18px;max-width:34em;color:#c9d4df}
+.btn{display:inline-block;margin-top:28px;padding:14px 26px;background:var(--amber);color:var(--ink);font-weight:700;text-decoration:none;border-radius:6px}
+.btn:hover,.btn:focus{background:#ffc83d}
+section{padding:60px 0}
+section h2{font-size:1.7rem;margin-bottom:8px}
+.lead{color:var(--muted);max-width:36em;margin-bottom:28px}
+.services{display:grid;gap:16px}
+.service{background:var(--mist);padding:22px;border-left:5px solid var(--teal)}
+.service h3{font-size:1.1rem;margin-bottom:6px}
+.service p{color:var(--muted);font-size:.97rem}
+.alt{background:var(--mist)}
+.steps{list-style:none;counter-reset:s}
+.steps li{counter-increment:s;position:relative;padding:0 0 22px 54px}
+.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:38px;height:38px;border-radius:50%;background:var(--teal);color:var(--white);font-family:"Trebuchet MS",Arial,sans-serif;font-weight:700;display:flex;align-items:center;justify-content:center}
+.steps h3{font-size:1.05rem}
+.steps p{color:var(--muted);font-size:.97rem}
+.contact{background:var(--ink);color:var(--white)}
+.contact .lead{color:#c9d4df}
+.contact a.link{display:block;margin-top:10px;font-family:"Trebuchet MS",Arial,sans-serif;font-size:1.05rem}
+footer{background:#08121f;color:#8fa0b2;padding:20px 0;font-size:.88rem;text-align:center}
+@media(min-width:700px){
+  .services{grid-template-columns:repeat(2,1fr)}
+  .hero{padding:90px 0 110px}
+}
+:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="bar">
+      <div class="brand">NexaWeb<span> Studio</span></div>
+      <nav>
+        <a href="#services">Services</a>
+        <a href="#process">Process</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+    <div class="hero">
+      <h1>Websites that bring your business more customers.</h1>
+      <p>We design and build fast, mobile-friendly websites for hotels, restaurants, startups and small businesses anywhere in the world.</p>
+      <a class="btn" href="#contact">Get a free quote</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="services">
+    <div class="wrap">
+      <h2>What we build</h2>
+      <p class="lead">Everything you need to get online and get found.</p>
+      <div class="services">
+        <div class="service">
+          <h3>Business websites</h3>
+          <p>Clean, professional sites that explain what you do and make it easy to contact you.</p>
+        </div>
+        <div class="service">
+          <h3>Hotel and restaurant sites</h3>
+          <p>Menus, rooms, photo galleries, maps and booking or enquiry buttons.</p>
+        </div>
+        <div class="service">
+          <h3>Landing pages</h3>
+          <p>One focused page for a product, offer or launch.</p>
+        </div>
+        <div class="service">
+          <h3>Search visibility (SEO)</h3>
+          <p>Page titles, keywords and speed set up so customers can find you on Google.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="process" class="alt">
+    <div class="wrap">
+      <h2>How we work</h2>
+      <p class="lead">Four clear steps, from first message to live website.</p>
+      <ol class="steps">
+        <li>
+          <h3>Talk</h3>
+          <p>You tell us about your business, your customers and your goals.</p>
+        </li>
+        <li>
+          <h3>Design</h3>
+          <p>We prepare a design and show it to you before building anything.</p>
+        </li>
+        <li>
+          <h3>Build</h3>
+          <p>We build the site, test it on phones and computers, and apply your changes.</p>
+        </li>
+        <li>
+          <h3>Launch</h3>
+          <p>Your website goes live on your own domain, and we stay available for updates.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <h2>Start your project</h2>
+      <p class="lead">Send us a message with your business name and what you need. We reply with a free quote.</p>
+      <a class="link" href="mailto:writingcarter809@gmail.com">writingcarter809@gmail.com</a>
+      <a class="link" href="https://wa.me/918890434796">WhatsApp: +91 88904 34796</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">&copy; 2026 NexaWeb Studio. All rights reserved.</div>
+</footer>
+
+</body>
+</html>
